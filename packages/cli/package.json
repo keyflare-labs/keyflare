@@ -36,7 +36,8 @@
     "ora": "^9.3.0",
     "wrangler": "^4.81.0",
     "zod": "^3.25.76",
-    "zod-openapi": "^4.2.4"
+    "zod-openapi": "^4.2.4",
+    "zod-to-json-schema": "^3.25.2"
   },
   "devDependencies": {
     "@keyflare/shared": "workspace:*",
